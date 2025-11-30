@@ -1,0 +1,28 @@
+# Environment variables
+.env
+*.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/*.log
+logs/*.json
+!logs/README.md
+
+# Database
+*.sql.backup
+*.sql.dump
+
+# PHP
+vendor/
+composer.phar
+composer.lock
